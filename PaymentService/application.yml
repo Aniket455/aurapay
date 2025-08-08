@@ -1,0 +1,27 @@
+server:
+  port: 8090
+
+spring:
+  application:
+    name: PAYMENT-SERVICE
+
+razorpay:
+  key: rzp_test_PfHjRtLQpBteHc
+  secret: AqYDObC1RcV1pedgz1jXf91c
+  webhook-secret: AqYDObC1RcV1pedgz1jXf91c  # Use the same secret from Razorpay dashboard
+
+
+eureka: 
+  client:
+    register-with-eureka: true
+    fetch-registry: true
+    serviceUrl:
+      defaultZone: http://localhost:8761/eureka/
+  instance:
+    hostname: localhost
+    prefer-ip-address: true
+
+#razorpay:
+# key: YOUR_RAZORPAY_KEY
+# secret: YOUR_RAZORPAY_SECRET
+# webhook-secret: razorpay_secret_webhook  # Use the same secret from Razorpay dashboard
